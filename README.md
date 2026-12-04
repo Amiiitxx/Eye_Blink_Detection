@@ -99,7 +99,7 @@ The system can display:
 
 ## 👨‍💻 Developer
 
-**Amith Kannan**
+**AMITH**
 
 GitHub: [@Amiiitxx](https://github.com/Amiiitxx)
 
